@@ -5,37 +5,47 @@ import { RevealMotion } from "./reveal-motion";
 const services = [
   {
     number: "01",
-    name: "Stillwater Massage",
+    name: "Relax",
     description:
-      "A slow, intuitive full-body massage for nervous-system ease, deeper rest, and a gentler return to yourself.",
-    duration: "60 / 90 min",
-    price: "from $120",
+      "A full-body wind down in the flowing Swedish style, created to soften tension and invite deep rest.",
+    duration: "60 / 90 / 120 min",
+    price: "from $90",
     tone: "sage",
   },
   {
     number: "02",
-    name: "Deep Release",
+    name: "Recovery",
     description:
-      "Focused therapeutic work for persistent tension, restricted movement, and bodies asking for meaningful relief.",
-    duration: "60 / 90 min",
-    price: "from $145",
-    tone: "clay",
+      "Sports-style, full-body massage with integrated stretching to support movement, resilience, and recovery.",
+    duration: "60 / 90 / 120 min",
+    price: "from $90",
+    tone: "sand",
   },
   {
     number: "03",
-    name: "Warm Stone Massage",
+    name: "Pain Management",
     description:
-      "Grounding warmth, flowing pressure, and quiet aromatics come together in a deeply restorative massage.",
-    duration: "90 min",
-    price: "$190",
-    tone: "sand",
+      "Focused bodywork that attends to problem areas, recurring tension, and the patterns surrounding your pain.",
+    duration: "60 / 90 / 120 min",
+    price: "from $90",
+    tone: "clay",
+  },
+  {
+    number: "04",
+    name: "Blend",
+    description:
+      "Deep listening to what your body needs, blending styles, pressure, pace, and focus into one responsive session.",
+    duration: "60 / 90 / 120 min",
+    price: "from $90",
+    tone: "linen",
   },
 ];
 
 const notes = [
-  ["Studio calm", "Visit a quiet private home studio prepared for unhurried care."],
-  ["Comfort, delivered", "Choose an in-home session and your therapist brings the table, linens, and essentials."],
-  ["Care that listens", "Every visit begins with a thoughtful check-in and is shaped around what your body needs."],
+  ["Your power to heal", "Your body carries innate wisdom and its own plan for healing."],
+  ["Quiet restoration", "Our bodies are meant to quietly restore homeostasis when given space, safety, and support."],
+  ["Innate light and joy", "You are love and light. You are inseparable from the living universe around you."],
+  ["God in every person", "Each session begins with reverence, unconditional acceptance, and recognition of God in all."],
 ];
 
 export default function Home() {
@@ -43,11 +53,11 @@ export default function Home() {
     <main>
       <RevealMotion />
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Touch of Grace home">
-          <span className="brand-mark">TG</span>
+        <a className="brand" href="#top" aria-label="Embodied Grace Massage home">
+          <span className="brand-mark">EG</span>
           <span>
-            Touch of Grace
-            <small>Therapeutic massage</small>
+            Embodied Grace
+            <small>Massage &middot; The Remembering Room</small>
           </span>
         </a>
         <nav className="nav-links" aria-label="Primary navigation">
@@ -62,13 +72,13 @@ export default function Home() {
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow">Therapeutic massage &middot; considered care</p>
+          <p className="eyebrow">Embodied care &middot; deep listening</p>
           <h1>
-            Return to <em>yourself.</em>
+            Remember your <em>wholeness.</em>
           </h1>
           <p className="hero-intro">
-            Restorative massage in a peaceful private studio&mdash;or brought to the
-            comfort of your home.
+            Offerings of deep listening, unconditional love, acceptance, and grace&mdash;
+            rooted in the recognition of God in all.
           </p>
           <div className="hero-actions">
             <a className="button" href="#book">
@@ -79,7 +89,7 @@ export default function Home() {
             </a>
           </div>
           <p className="trust-line">
-            <span aria-hidden="true">&#10022;</span> Licensed care &middot; Thoughtful intake &middot; Unhurried sessions
+            <span aria-hidden="true">&#10022;</span> Beauty &middot; Bliss &middot; Ease
           </p>
         </div>
         <div className="hero-visual" aria-label="Therapeutic massage session">
@@ -98,11 +108,11 @@ export default function Home() {
             <i />
           </div>
           <p className="hero-seal">
-            <span>Care that</span>
-            meets you
-            <em>where you are</em>
+            <span>Remembering</span>
+            love &amp; light
+            <em>already within</em>
           </p>
-          <p className="image-credit">Concept imagery: Touch of Grace</p>
+          <p className="image-credit">Concept imagery: Embodied Grace</p>
         </div>
       </section>
 
@@ -111,8 +121,8 @@ export default function Home() {
         <div className="location-choice">
           <span className="location-number">01</span>
           <div>
-            <strong>Private home studio</strong>
-            <small>A quiet, prepared space</small>
+            <strong>The Remembering Room</strong>
+            <small>A quiet private home studio</small>
           </div>
         </div>
         <div className="location-choice">
@@ -128,8 +138,8 @@ export default function Home() {
       <section className="services section" id="services">
         <div className="section-heading reveal">
           <div>
-            <p className="eyebrow">The treatment menu</p>
-            <h2>Three ways to feel <em>more at home</em> in your body.</h2>
+            <p className="eyebrow">Massage offerings</p>
+            <h2>Four ways to meet your body <em>with grace.</em></h2>
           </div>
           <p>
             Every session is responsive rather than routine. Pressure, pace,
@@ -154,7 +164,7 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <p className="pricing-note">In-home visits may include a modest travel fee based on distance. Your total is always confirmed before the appointment.</p>
+        <p className="pricing-note"><strong>Session pricing:</strong> 60 minutes &mdash; $90 &middot; 90 minutes &mdash; $120 &middot; 120 minutes &mdash; $160. In-home visits may include a travel fee based on distance.</p>
       </section>
 
       <section className="two-places section" id="your-place-or-ours">
@@ -168,12 +178,12 @@ export default function Home() {
           <p className="photo-label">Professional care, wherever you exhale best.</p>
         </div>
         <div className="place-copy reveal">
-          <p className="eyebrow">Your place or ours</p>
-          <h2>Comfort comes <em>to you.</em></h2>
+          <p className="eyebrow">The Remembering Room or your home</p>
+          <h2>Grace meets <em>you.</em></h2>
           <p className="large-copy">
-            At-home massage should feel just as considered as a studio visit.
-            We bring a professional table, fresh linens, and the small details
-            that turn your room into a place to let go.
+            Visit The Remembering Room, a peaceful private home studio, or receive
+            the same attentive care in your own space. Every detail is offered as
+            an invitation to soften, listen, and remember.
           </p>
           <div className="place-points">
             <div><span>01</span><p><strong>Choose a clear space</strong>Roughly 6 x 8 feet is ideal for the table and easy movement.</p></div>
@@ -186,8 +196,8 @@ export default function Home() {
 
       <section className="approach section" id="about">
         <div className="approach-intro reveal">
-          <p className="eyebrow">A softer standard of care</p>
-          <h2>Skilled hands.<br /><em>Present attention.</em></h2>
+          <p className="eyebrow">Remembering</p>
+          <h2>Your body knows.<br /><em>Your light remains.</em></h2>
         </div>
         <div className="approach-notes">
           {notes.map(([title, copy], index) => (
@@ -211,20 +221,20 @@ export default function Home() {
       <BookingFlow />
 
       <section className="closing-quote section reveal">
-        <p className="eyebrow">A note from Touch of Grace</p>
-        <blockquote>&ldquo;Your body does not need to earn rest. It only needs a place safe enough to receive it.&rdquo;</blockquote>
+        <p className="eyebrow">A note from Embodied Grace</p>
+        <blockquote>&ldquo;Your body carries its own plan to heal. Sometimes it only needs loving presence and room to remember.&rdquo;</blockquote>
         <a className="button button-light" href="#book">Book your massage <span aria-hidden="true">{"\u2197"}</span></a>
       </section>
 
       <footer>
         <a className="brand footer-brand" href="#top">
-          <span className="brand-mark">TG</span>
-          <span>Touch of Grace<small>Therapeutic massage</small></span>
+          <span className="brand-mark">EG</span>
+          <span>Embodied Grace<small>Massage &middot; The Remembering Room</small></span>
         </a>
         <div><strong>Explore</strong><a href="#services">Treatments</a><a href="#your-place-or-ours">In-home visits</a><a href="#about">Our approach</a></div>
-        <div><strong>Visit</strong><span>Private home studio</span><span>Mobile appointments available</span><span>By appointment only</span></div>
+        <div><strong>Visit</strong><span>The Remembering Room</span><span>Mobile appointments available</span><span>By appointment only</span></div>
         <div><strong>Begin</strong><a href="#book">Request a booking</a><span>Gift certificates coming soon</span></div>
-        <p className="footer-bottom">&copy; {new Date().getFullYear()} Touch of Grace &middot; All care, no hurry.</p>
+        <p className="footer-bottom">&copy; {new Date().getFullYear()} Embodied Grace Massage &middot; Beauty, bliss, and ease.</p>
       </footer>
     </main>
   );

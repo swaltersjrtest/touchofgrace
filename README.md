@@ -1,6 +1,6 @@
-# Touch of Grace
+# Embodied Grace Massage
 
-An upscale, responsive massage website for private-studio and in-home appointments. Built with Next.js for GitHub and Vercel.
+An upscale, responsive massage website for The Remembering Room and in-home appointments. Built with Next.js for GitHub and Vercel.
 
 ## Local development
 
@@ -26,4 +26,4 @@ The current booking experience is a polished front-end request flow. Before laun
 
 ## Photography
 
-Placeholder photography is sourced from free-to-use Unsplash and Pexels collections. Source links are credited in the site footer and should be reviewed when final brand photography is supplied.
+The current concept photography and social-sharing artwork are generated placeholder assets created for this brand. Replace them with final approved photography when it becomes available.

@@ -16,20 +16,20 @@ const sans = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://touch-of-grace.vercel.app"),
-  title: "Touch of Grace | Therapeutic Massage, Wherever You Exhale Best",
-  description: "Restorative massage in a peaceful private home studio or brought to the comfort of your home.",
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://touchofgrace.vercel.app"),
+  title: "Embodied Grace Massage | The Remembering Room",
+  description: "Massage offerings rooted in deep listening, acceptance, and grace, available in The Remembering Room or your home.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
   openGraph: {
-    title: "Touch of Grace Therapeutic Massage",
-    description: "Private studio and in-home massage shaped around what your body needs.",
+    title: "Embodied Grace Massage | The Remembering Room",
+    description: "Deeply attentive massage in a peaceful private studio or the comfort of your home.",
     type: "website",
-    images: [{ url: "/og.png", width: 1536, height: 912, alt: "Touch of Grace - Return to yourself" }],
+    images: [{ url: "/og.png", width: 1731, height: 909, alt: "Embodied Grace Massage - Remember your wholeness" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Touch of Grace Therapeutic Massage",
-    description: "Private studio and in-home massage shaped around what your body needs.",
+    title: "Embodied Grace Massage | The Remembering Room",
+    description: "Deeply attentive massage in a peaceful private studio or the comfort of your home.",
     images: ["/og.png"],
   },
 };

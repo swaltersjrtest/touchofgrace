@@ -17,8 +17,8 @@ type Booking = {
 
 const initialBooking: Booking = {
   location: "studio",
-  service: "Stillwater Massage",
-  duration: "60 minutes",
+  service: "Relax",
+  duration: "60 minutes - $90",
   date: "",
   time: "",
   name: "",
@@ -50,7 +50,7 @@ export function BookingFlow() {
 
   const summary = [
     `${booking.service} - ${booking.duration}`,
-    booking.location === "home" ? "In-home visit" : "Private studio visit",
+    booking.location === "home" ? "In-home visit" : "The Remembering Room",
     `${booking.date || "Date to confirm"} at ${booking.time || "time to confirm"}`,
     booking.name ? `${booking.name} | ${booking.email} | ${booking.phone}` : "Contact details pending",
     booking.location === "home" && booking.address ? `Address: ${booking.address}` : "",
@@ -58,7 +58,7 @@ export function BookingFlow() {
   ].filter(Boolean).join("\n");
 
   async function copySummary() {
-    await navigator.clipboard.writeText(`Touch of Grace booking request\n\n${summary}`);
+    await navigator.clipboard.writeText(`Embodied Grace Massage booking request\n\n${summary}`);
   }
 
   return (
@@ -97,7 +97,7 @@ export function BookingFlow() {
                 <label className={`option-card ${booking.location === "studio" ? "selected" : ""}`}>
                   <input type="radio" name="location" checked={booking.location === "studio"} onChange={() => update("location", "studio")} />
                   <span className="option-icon" aria-hidden="true">01</span>
-                  <span><strong>Private home studio</strong><small>A calm, fully prepared treatment space.</small></span>
+                  <span><strong>The Remembering Room</strong><small>A calm, fully prepared private home studio.</small></span>
                   <b>Included</b>
                 </label>
                 <label className={`option-card ${booking.location === "home" ? "selected" : ""}`}>
@@ -116,12 +116,12 @@ export function BookingFlow() {
                 <div className="form-grid">
                   <label>Massage
                     <select value={booking.service} onChange={(e) => update("service", e.target.value)}>
-                      <option>Stillwater Massage</option><option>Deep Release</option><option>Warm Stone Massage</option>
+                      <option>Relax</option><option>Recovery</option><option>Pain Management</option><option>Blend</option>
                     </select>
                   </label>
                   <label>Duration
                     <select value={booking.duration} onChange={(e) => update("duration", e.target.value)}>
-                      <option>60 minutes</option><option>90 minutes</option><option>120 minutes</option>
+                      <option>60 minutes - $90</option><option>90 minutes - $120</option><option>120 minutes - $160</option>
                     </select>
                   </label>
                   <label>Preferred date
@@ -147,7 +147,7 @@ export function BookingFlow() {
                   {booking.location === "home" && <label>Session address<input required autoComplete="street-address" value={booking.address} onChange={(e) => update("address", e.target.value)} /></label>}
                   <label className="full-width">Anything we should know?<textarea rows={3} placeholder="Focus areas, accessibility needs, parking notes, or simply what you hope to feel after." value={booking.notes} onChange={(e) => update("notes", e.target.value)} /></label>
                 </div>
-                <label className="consent"><input type="checkbox" required /> I understand this is a request and my appointment is confirmed only after I hear from Touch of Grace.</label>
+                <label className="consent"><input type="checkbox" required /> I understand this is a request and my appointment is confirmed only after I hear from Embodied Grace Massage.</label>
                 <div className="booking-buttons"><button className="button-secondary" type="button" onClick={() => setStep(2)}>Back</button><button className="button" type="submit">Review request <span aria-hidden="true">{"\u2197"}</span></button></div>
               </fieldset>
             )}

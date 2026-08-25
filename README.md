@@ -1,6 +1,6 @@
-# Embodied Grace Massage
+# Rasa Room Bodywork
 
-An upscale, responsive massage website for The Remembering Room and in-home appointments. Built with Next.js for GitHub and Vercel.
+An upscale, responsive bodywork website for private-studio and in-home appointments. Built with Next.js for GitHub and Vercel.
 
 ## Local development
 

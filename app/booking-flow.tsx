@@ -50,7 +50,7 @@ export function BookingFlow() {
 
   const summary = [
     `${booking.service} - ${booking.duration}`,
-    booking.location === "home" ? "In-home visit" : "The Remembering Room",
+    booking.location === "home" ? "Mobile bodywork visit" : "Private studio visit",
     `${booking.date || "Date to confirm"} at ${booking.time || "time to confirm"}`,
     booking.name ? `${booking.name} | ${booking.email} | ${booking.phone}` : "Contact details pending",
     booking.location === "home" && booking.address ? `Address: ${booking.address}` : "",
@@ -58,15 +58,15 @@ export function BookingFlow() {
   ].filter(Boolean).join("\n");
 
   async function copySummary() {
-    await navigator.clipboard.writeText(`Embodied Grace Massage booking request\n\n${summary}`);
+    await navigator.clipboard.writeText(`Rasa Room Bodywork session request\n\n${summary}`);
   }
 
   return (
     <section className="booking section" id="book">
       <div className="booking-intro reveal">
         <p className="eyebrow">Request an appointment</p>
-        <h2>A little ease,<br /><em>already beginning.</em></h2>
-        <p>Share what would feel best. We&apos;ll confirm timing, location, travel details, and any questions before your appointment is finalized.</p>
+        <h2>Your session,<br /><em>thoughtfully shaped.</em></h2>
+        <p>Tell us what you need and where you would like to receive care. We&apos;ll confirm timing, location, travel details, and any questions before the appointment is finalized.</p>
         <div className="booking-assurance"><span>1</span>Choose your setting</div>
         <div className="booking-assurance"><span>2</span>Shape your session</div>
         <div className="booking-assurance"><span>3</span>Request your time</div>
@@ -80,7 +80,7 @@ export function BookingFlow() {
         {reviewed ? (
           <div className="booking-review" aria-live="polite">
             <p className="eyebrow">Your request is ready</p>
-            <h3>One last graceful detail.</h3>
+            <h3>Review the details.</h3>
             <pre>{summary}</pre>
             <p className="integration-note">This preview keeps your request private. Connect the business&apos;s scheduling link or booking inbox before launch to send requests automatically.</p>
             <div className="booking-buttons">
@@ -97,16 +97,16 @@ export function BookingFlow() {
                 <label className={`option-card ${booking.location === "studio" ? "selected" : ""}`}>
                   <input type="radio" name="location" checked={booking.location === "studio"} onChange={() => update("location", "studio")} />
                   <span className="option-icon" aria-hidden="true">01</span>
-                  <span><strong>The Remembering Room</strong><small>A calm, fully prepared private home studio.</small></span>
+                  <span><strong>Private studio</strong><small>A calm, fully prepared treatment room.</small></span>
                   <b>Included</b>
                 </label>
                 <label className={`option-card ${booking.location === "home" ? "selected" : ""}`}>
                   <input type="radio" name="location" checked={booking.location === "home"} onChange={() => update("location", "home")} />
                   <span className="option-icon" aria-hidden="true">02</span>
-                  <span><strong>In your home</strong><small>We bring the table, linens, and essentials.</small></span>
+                  <span><strong>Mobile bodywork</strong><small>We bring the table, linens, and essentials to you.</small></span>
                   <b>Travel may apply</b>
                 </label>
-                <button className="button booking-next" type="button" onClick={() => setStep(2)}>Choose treatment <span aria-hidden="true">{"\u2192"}</span></button>
+                <button className="button booking-next" type="button" onClick={() => setStep(2)}>Choose offering <span aria-hidden="true">{"\u2192"}</span></button>
               </fieldset>
             )}
 
@@ -114,7 +114,7 @@ export function BookingFlow() {
               <fieldset>
                 <legend>What does your body need?</legend>
                 <div className="form-grid">
-                  <label>Massage
+                  <label>Bodywork offering
                     <select value={booking.service} onChange={(e) => update("service", e.target.value)}>
                       <option>Relax</option><option>Recovery</option><option>Pain Management</option><option>Blend</option>
                     </select>
@@ -147,7 +147,7 @@ export function BookingFlow() {
                   {booking.location === "home" && <label>Session address<input required autoComplete="street-address" value={booking.address} onChange={(e) => update("address", e.target.value)} /></label>}
                   <label className="full-width">Anything we should know?<textarea rows={3} placeholder="Focus areas, accessibility needs, parking notes, or simply what you hope to feel after." value={booking.notes} onChange={(e) => update("notes", e.target.value)} /></label>
                 </div>
-                <label className="consent"><input type="checkbox" required /> I understand this is a request and my appointment is confirmed only after I hear from Embodied Grace Massage.</label>
+                <label className="consent"><input type="checkbox" required /> I understand this is a request and my appointment is confirmed only after I hear from Rasa Room Bodywork.</label>
                 <div className="booking-buttons"><button className="button-secondary" type="button" onClick={() => setStep(2)}>Back</button><button className="button" type="submit">Review request <span aria-hidden="true">{"\u2197"}</span></button></div>
               </fieldset>
             )}

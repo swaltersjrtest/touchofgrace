@@ -7,7 +7,8 @@ const services = [
     number: "01",
     name: "Relax",
     description:
-      "A full-body wind down in the flowing Swedish style, created to soften tension and invite deep rest.",
+      "A full-body Swedish-style session with flowing pressure to settle the nervous system and invite deep rest.",
+    bestFor: "Rest & nervous-system ease",
     duration: "60 / 90 / 120 min",
     price: "from $90",
     tone: "sage",
@@ -16,7 +17,8 @@ const services = [
     number: "02",
     name: "Recovery",
     description:
-      "Sports-style, full-body massage with integrated stretching to support movement, resilience, and recovery.",
+      "Sports-style bodywork with integrated stretching to support mobility, training, and post-activity recovery.",
+    bestFor: "Mobility & active recovery",
     duration: "60 / 90 / 120 min",
     price: "from $90",
     tone: "sand",
@@ -25,7 +27,8 @@ const services = [
     number: "03",
     name: "Pain Management",
     description:
-      "Focused bodywork that attends to problem areas, recurring tension, and the patterns surrounding your pain.",
+      "Focused work for problem areas, recurring tension, and the movement patterns that may be contributing to pain.",
+    bestFor: "Targeted relief & support",
     duration: "60 / 90 / 120 min",
     price: "from $90",
     tone: "clay",
@@ -34,7 +37,8 @@ const services = [
     number: "04",
     name: "Blend",
     description:
-      "Deep listening to what your body needs, blending styles, pressure, pace, and focus into one responsive session.",
+      "A responsive session that blends techniques, pressure, pace, and focus around what your body needs that day.",
+    bestFor: "Whole-person, tailored care",
     duration: "60 / 90 / 120 min",
     price: "from $90",
     tone: "linen",
@@ -42,10 +46,16 @@ const services = [
 ];
 
 const notes = [
-  ["Your power to heal", "Your body carries innate wisdom and its own plan for healing."],
-  ["Quiet restoration", "Our bodies are meant to quietly restore homeostasis when given space, safety, and support."],
-  ["Innate light and joy", "You are love and light. You are inseparable from the living universe around you."],
-  ["God in every person", "Each session begins with reverence, unconditional acceptance, and recognition of God in all."],
+  ["Listen first", "Every session begins with a thoughtful conversation about what you feel and what you need."],
+  ["Work with intention", "Pressure, pace, and technique are selected purposefully rather than applied by routine."],
+  ["Make room for rest", "A calm setting and unhurried transitions help the benefits of bodywork continue after the table."],
+  ["Care that adapts", "Your session can change as your body responds, with comfort and consent guiding the work."],
+];
+
+const pricing = [
+  ["60", "$90", "Focused reset"],
+  ["90", "$120", "Most requested"],
+  ["120", "$160", "Extended care"],
 ];
 
 export default function Home() {
@@ -53,43 +63,43 @@ export default function Home() {
     <main>
       <RevealMotion />
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Embodied Grace Massage home">
-          <span className="brand-mark">EG</span>
+        <a className="brand" href="#top" aria-label="Rasa Room Bodywork home">
+          <span className="brand-mark">RR</span>
           <span>
-            Embodied Grace
-            <small>Massage &middot; The Remembering Room</small>
+            Rasa Room
+            <small>Bodywork &middot; Studio + Mobile</small>
           </span>
         </a>
         <nav className="nav-links" aria-label="Primary navigation">
-          <a href="#services">Treatments</a>
-          <a href="#your-place-or-ours">How it works</a>
-          <a href="#about">Our approach</a>
+          <a href="#services">Offerings</a>
+          <a href="#experience">Experience</a>
+          <a href="#approach">Approach</a>
         </nav>
         <a className="button button-small" href="#book">
-          Book your massage <span aria-hidden="true">{"\u2197"}</span>
+          Request a session <span aria-hidden="true">{"\u2197"}</span>
         </a>
       </header>
 
       <section className="hero" id="top">
         <div className="hero-copy">
-          <p className="eyebrow">Embodied care &middot; deep listening</p>
+          <p className="eyebrow">Personalized bodywork &middot; studio + mobile</p>
           <h1>
-            Remember your <em>wholeness.</em>
+            Come home to <em>your body.</em>
           </h1>
           <p className="hero-intro">
-            Offerings of deep listening, unconditional love, acceptance, and grace&mdash;
-            rooted in the recognition of God in all.
+            Thoughtful, responsive bodywork shaped around how you feel, how you move,
+            and what would help you leave with more ease.
           </p>
           <div className="hero-actions">
             <a className="button" href="#book">
-              Find your time <span aria-hidden="true">{"\u2197"}</span>
+              Request a session <span aria-hidden="true">{"\u2197"}</span>
             </a>
             <a className="text-link" href="#services">
-              Explore treatments <span aria-hidden="true">{"\u2193"}</span>
+              View offerings <span aria-hidden="true">{"\u2193"}</span>
             </a>
           </div>
           <p className="trust-line">
-            <span aria-hidden="true">&#10022;</span> Beauty &middot; Bliss &middot; Ease
+            <span aria-hidden="true">&#10022;</span> Thoughtful intake &middot; Tailored pressure &middot; Unhurried care
           </p>
         </div>
         <div className="hero-visual" aria-label="Therapeutic massage session">
@@ -108,11 +118,11 @@ export default function Home() {
             <i />
           </div>
           <p className="hero-seal">
-            <span>Remembering</span>
-            love &amp; light
-            <em>already within</em>
+            <span>Bodywork with</span>
+            presence
+            <em>room to breathe</em>
           </p>
-          <p className="image-credit">Concept imagery: Embodied Grace</p>
+          <p className="image-credit">Rasa Room Bodywork</p>
         </div>
       </section>
 
@@ -121,15 +131,15 @@ export default function Home() {
         <div className="location-choice">
           <span className="location-number">01</span>
           <div>
-            <strong>The Remembering Room</strong>
-            <small>A quiet private home studio</small>
+            <strong>Private studio</strong>
+            <small>A calm, prepared treatment room</small>
           </div>
         </div>
         <div className="location-choice">
           <span className="location-number">02</span>
           <div>
-            <strong>In your home</strong>
-            <small>Table, linens & care arrive with us</small>
+            <strong>Mobile bodywork</strong>
+            <small>Table, linens, and care come to you</small>
           </div>
         </div>
         <a href="#book">Check availability <span aria-hidden="true">{"\u2192"}</span></a>
@@ -138,12 +148,12 @@ export default function Home() {
       <section className="services section" id="services">
         <div className="section-heading reveal">
           <div>
-            <p className="eyebrow">Massage offerings</p>
-            <h2>Four ways to meet your body <em>with grace.</em></h2>
+            <p className="eyebrow">Bodywork offerings</p>
+            <h2>Choose a direction.<br /><em>We tailor the session.</em></h2>
           </div>
           <p>
-            Every session is responsive rather than routine. Pressure, pace,
-            and focus are tailored in the moment&mdash;never rushed, never one-size-fits-all.
+            Begin with the outcome you want. From there, each session is adapted
+            to your body, preferences, and comfort in real time.
           </p>
         </div>
         <div className="service-grid">
@@ -155,6 +165,7 @@ export default function Home() {
               </div>
               <h3>{service.name}</h3>
               <p>{service.description}</p>
+              <p className="service-benefit"><span>Best for</span>{service.bestFor}</p>
               <div className="service-footer">
                 <strong>{service.price}</strong>
                 <a href="#book" aria-label={`Book ${service.name}`}>
@@ -164,10 +175,20 @@ export default function Home() {
             </article>
           ))}
         </div>
-        <p className="pricing-note"><strong>Session pricing:</strong> 60 minutes &mdash; $90 &middot; 90 minutes &mdash; $120 &middot; 120 minutes &mdash; $160. In-home visits may include a travel fee based on distance.</p>
+        <div className="pricing-rail reveal" aria-label="Session pricing">
+          <div className="pricing-intro"><span>Simple pricing</span><strong>Choose your time</strong></div>
+          {pricing.map(([minutes, price, note]) => (
+            <div className="price-option" key={minutes}>
+              <span>{minutes}<small>minutes</small></span>
+              <strong>{price}</strong>
+              <small>{note}</small>
+            </div>
+          ))}
+        </div>
+        <p className="pricing-note">Mobile visits may include a travel fee based on distance. Your complete total is confirmed before the appointment.</p>
       </section>
 
-      <section className="two-places section" id="your-place-or-ours">
+      <section className="two-places section" id="experience">
         <div className="place-photo reveal">
           <Image
             src="/in-home-hands-zen.webp"
@@ -175,29 +196,29 @@ export default function Home() {
             fill
             sizes="(max-width: 900px) 100vw, 48vw"
           />
-          <p className="photo-label">Professional care, wherever you exhale best.</p>
+          <p className="photo-label">The same considered care, in either setting.</p>
         </div>
         <div className="place-copy reveal">
-          <p className="eyebrow">The Remembering Room or your home</p>
-          <h2>Grace meets <em>you.</em></h2>
+          <p className="eyebrow">Studio calm or comfort at home</p>
+          <h2>Your session,<br /><em>your setting.</em></h2>
           <p className="large-copy">
-            Visit The Remembering Room, a peaceful private home studio, or receive
-            the same attentive care in your own space. Every detail is offered as
-            an invitation to soften, listen, and remember.
+            Visit the private Rasa Room studio or receive the same professional
+            standard of bodywork in your own home. Either way, your session starts
+            with listening and ends without a rush.
           </p>
           <div className="place-points">
-            <div><span>01</span><p><strong>Choose a clear space</strong>Roughly 6 x 8 feet is ideal for the table and easy movement.</p></div>
-            <div><span>02</span><p><strong>We bring the essentials</strong>Table, linens, bolster, music, and professional massage products.</p></div>
-            <div><span>03</span><p><strong>You keep the calm</strong>No drive home. No rushing. Just water, rest, and your own quiet.</p></div>
+            <div><span>01</span><p><strong>Start with a check-in</strong>We talk through goals, pressure, focus areas, and anything your body is navigating.</p></div>
+            <div><span>02</span><p><strong>Settle into tailored care</strong>Your therapist adjusts technique and pace as the session unfolds.</p></div>
+            <div><span>03</span><p><strong>Leave with a clear next step</strong>Take your time, hydrate, and receive simple aftercare guidance when useful.</p></div>
           </div>
           <a className="text-link dark" href="#book">Plan an in-home session <span aria-hidden="true">{"\u2192"}</span></a>
         </div>
       </section>
 
-      <section className="approach section" id="about">
+      <section className="approach section" id="approach">
         <div className="approach-intro reveal">
-          <p className="eyebrow">Remembering</p>
-          <h2>Your body knows.<br /><em>Your light remains.</em></h2>
+          <p className="eyebrow">The Rasa Room approach</p>
+          <h2>Body-led care.<br /><em>Clear intention.</em></h2>
         </div>
         <div className="approach-notes">
           {notes.map(([title, copy], index) => (
@@ -221,20 +242,20 @@ export default function Home() {
       <BookingFlow />
 
       <section className="closing-quote section reveal">
-        <p className="eyebrow">A note from Embodied Grace</p>
-        <blockquote>&ldquo;Your body carries its own plan to heal. Sometimes it only needs loving presence and room to remember.&rdquo;</blockquote>
-        <a className="button button-light" href="#book">Book your massage <span aria-hidden="true">{"\u2197"}</span></a>
+        <p className="eyebrow">Rasa Room Bodywork</p>
+        <blockquote>&ldquo;Skilled touch can create the quiet your body needs to soften, reset, and move with greater ease.&rdquo;</blockquote>
+        <a className="button button-light" href="#book">Request a session <span aria-hidden="true">{"\u2197"}</span></a>
       </section>
 
       <footer>
         <a className="brand footer-brand" href="#top">
-          <span className="brand-mark">EG</span>
-          <span>Embodied Grace<small>Massage &middot; The Remembering Room</small></span>
+          <span className="brand-mark">RR</span>
+          <span>Rasa Room<small>Bodywork &middot; Studio + Mobile</small></span>
         </a>
-        <div><strong>Explore</strong><a href="#services">Treatments</a><a href="#your-place-or-ours">In-home visits</a><a href="#about">Our approach</a></div>
-        <div><strong>Visit</strong><span>The Remembering Room</span><span>Mobile appointments available</span><span>By appointment only</span></div>
+        <div><strong>Explore</strong><a href="#services">Offerings</a><a href="#experience">Studio + mobile</a><a href="#approach">Our approach</a></div>
+        <div><strong>Visit</strong><span>Private home studio</span><span>Mobile appointments available</span><span>By appointment only</span></div>
         <div><strong>Begin</strong><a href="#book">Request a booking</a><span>Gift certificates coming soon</span></div>
-        <p className="footer-bottom">&copy; {new Date().getFullYear()} Embodied Grace Massage &middot; Beauty, bliss, and ease.</p>
+        <p className="footer-bottom">&copy; {new Date().getFullYear()} Rasa Room Bodywork &middot; Thoughtful care, wherever you exhale best.</p>
       </footer>
     </main>
   );

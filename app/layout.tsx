@@ -17,19 +17,19 @@ const sans = Manrope({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://touchofgrace.vercel.app"),
-  title: "Embodied Grace Massage | The Remembering Room",
-  description: "Massage offerings rooted in deep listening, acceptance, and grace, available in The Remembering Room or your home.",
+  title: "Rasa Room Bodywork | Studio + In-Home Sessions",
+  description: "Thoughtful, personalized bodywork for rest, recovery, mobility, and pain support in a private studio or your home.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
   openGraph: {
-    title: "Embodied Grace Massage | The Remembering Room",
-    description: "Deeply attentive massage in a peaceful private studio or the comfort of your home.",
+    title: "Rasa Room Bodywork | Come Home to Your Body",
+    description: "Personalized bodywork in a private studio or the comfort of your home.",
     type: "website",
-    images: [{ url: "/og.png", width: 1731, height: 909, alt: "Embodied Grace Massage - Remember your wholeness" }],
+    images: [{ url: "/og.png", width: 1731, height: 909, alt: "Rasa Room Bodywork - Come home to your body" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Embodied Grace Massage | The Remembering Room",
-    description: "Deeply attentive massage in a peaceful private studio or the comfort of your home.",
+    title: "Rasa Room Bodywork | Come Home to Your Body",
+    description: "Personalized bodywork in a private studio or the comfort of your home.",
     images: ["/og.png"],
   },
 };
